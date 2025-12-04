@@ -1,0 +1,24 @@
+{
+  "name": "nextjs-dummyjson-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "13.4.10",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "next-auth": "^4.22.1",
+    "axios": "^1.4.0",
+    "zustand": "^4.3.8",
+    "@mui/material": "^5.14.0",
+    "@emotion/react": "^11.11.0",
+    "@emotion/styled": "^11.11.0",
+    "@mui/icons-material": "^5.14.0",
+    "swr": "^2.1.1"
+  }
+}
